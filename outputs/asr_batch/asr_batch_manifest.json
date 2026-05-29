@@ -1,0 +1,76 @@
+{
+  "dataset_root": "C:\\Users\\DHARMESH M\\Documents\\Projects\\speechguard\\data\\external\\LibriSpeech",
+  "num_pairs": 10,
+  "pairs": [
+    {
+      "pair_index": 1,
+      "far_utt_id": "8629-261139-0067",
+      "far_text": "but she mistook the action mistook my purpose and",
+      "near_utt_id": "118-47824-0030",
+      "near_text": "graham on the other hand was ill at ease"
+    },
+    {
+      "pair_index": 2,
+      "far_utt_id": "3242-8112-0038",
+      "far_text": "mantelish talks of something he calls proximity influence",
+      "near_utt_id": "118-47824-0021",
+      "near_text": "fact is bobby i left new york too suddenly"
+    },
+    {
+      "pair_index": 3,
+      "far_utt_id": "4680-16042-0004",
+      "far_text": "marius had but a step more to take",
+      "near_utt_id": "1088-134315-0055",
+      "near_text": "in that case was a new steel key"
+    },
+    {
+      "pair_index": 4,
+      "far_utt_id": "7859-102519-0051",
+      "far_text": "and every year their ravages penetrated further inland",
+      "near_utt_id": "669-129074-0023",
+      "near_text": "she would break off in the midst of the song"
+    },
+    {
+      "pair_index": 5,
+      "far_utt_id": "8629-261139-0041",
+      "far_text": "the tide was up and over swept everything for an instant",
+      "near_utt_id": "1970-28415-0023",
+      "near_text": "where people were making their gifts to god"
+    },
+    {
+      "pair_index": 6,
+      "far_utt_id": "1867-154075-0019",
+      "far_text": "he knew every line in that sharp profile thank you",
+      "near_utt_id": "118-47824-0060",
+      "near_text": "such a figure was appropriate to the cedars"
+    },
+    {
+      "pair_index": 7,
+      "far_utt_id": "7859-102519-0019",
+      "far_text": "where the romans had still maintained themselves by hard fighting",
+      "near_utt_id": "2136-5147-0022",
+      "near_text": "has gone to the billiard room i think"
+    },
+    {
+      "pair_index": 8,
+      "far_utt_id": "332-128985-0088",
+      "far_text": "and after that he entirely dropped roc from his chronicles",
+      "near_utt_id": "118-47824-0022",
+      "near_text": "you see i spent a good deal in smithtown yesterday"
+    },
+    {
+      "pair_index": 9,
+      "far_utt_id": "1898-145715-0035",
+      "far_text": "here again she received a present with the same injunctions",
+      "near_utt_id": "332-128985-0072",
+      "near_text": "from the active practice of his profession"
+    },
+    {
+      "pair_index": 10,
+      "far_utt_id": "1088-134315-0023",
+      "far_text": "closed the door carefully and returned to the house",
+      "near_utt_id": "163-122947-0006",
+      "near_text": "now with red light now with green"
+    }
+  ]
+}

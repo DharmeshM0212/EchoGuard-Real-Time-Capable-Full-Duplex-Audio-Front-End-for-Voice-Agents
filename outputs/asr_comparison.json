@@ -1,0 +1,20 @@
+{
+  "reference_text": "graham on the other hand was ill at ease",
+  "raw_mic": {
+    "audio": "C:\\Users\\DHARMESH M\\Documents\\Projects\\speechguard\\outputs\\asr_raw_mic.wav",
+    "transcript": "but you mistake the action mr bramber the other hand was ill of eat",
+    "wer": 1.0
+  },
+  "echoguard_clean": {
+    "audio": "C:\\Users\\DHARMESH M\\Documents\\Projects\\speechguard\\outputs\\asr_echoguard_clean.wav",
+    "transcript": "ram on the other hand was ill of eat",
+    "wer": 0.3333333333333333
+  },
+  "near_clean_upper_bound": {
+    "audio": "C:\\Users\\DHARMESH M\\Documents\\Projects\\speechguard\\outputs\\asr_reference_near.wav",
+    "transcript": "graham on the other hand was l a v 's",
+    "wer": 0.4444444444444444
+  },
+  "wer_absolute_improvement": 0.6666666666666667,
+  "wer_relative_improvement_percent": 66.66666666666667
+}

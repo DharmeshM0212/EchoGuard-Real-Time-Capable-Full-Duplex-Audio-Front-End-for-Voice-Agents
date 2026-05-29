@@ -1,0 +1,17 @@
+Reference:
+graham on the other hand was ill at ease
+
+Raw mic transcript:
+but you mistake the action mr bramber the other hand was ill of eat
+
+EchoGuard transcript:
+ram on the other hand was ill of eat
+
+Near-clean transcript:
+graham on the other hand was l a v 's
+
+Raw mic WER: 1.000000
+EchoGuard WER: 0.333333
+Near-clean WER: 0.444444
+Absolute WER improvement: 0.666667
+Relative WER improvement percent: 66.67

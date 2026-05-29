@@ -1,0 +1,58 @@
+# EchoGuard default configuration
+# Real-time full-duplex audio reliability layer for voice agents.
+
+audio:
+  sample_rate: 16000          # Hz. 16 kHz is common for speech/telephony-style systems.
+  frame_ms: 20                # Each processing frame is 20 ms.
+  hop_ms: 10                  # 10 ms hop gives overlap-style low-latency updates.
+  max_abs_value: 0.99         # Prevents WAV clipping after synthetic mixing.
+
+simulation:
+  duration_sec: 8.0
+
+  # Far-end audio represents the AI agent / TTS playback.
+  far_start_sec: 0.7
+  far_duration_sec: 4.5
+
+  # Near-end audio represents the human user speaking.
+  # This deliberately overlaps with far-end audio to create barge-in / double-talk.
+  near_start_sec: 2.6
+  near_duration_sec: 3.2
+
+  # Echo path: far-end speaker leaks into microphone.
+  echo_delay_ms: 85           # True acoustic delay. Our estimator must recover this.
+  echo_gain: 0.55             # Echo strength leaking into mic.
+  echo_decay: 0.65            # Multipath decay for synthetic room echo.
+  echo_taps: 5                # Number of echo reflections.
+
+  # Background noise added to microphone.
+  noise_snr_db: 12.0          # Lower = noisier. 12 dB is a realistic noisy call.
+
+  # Packet/network impairment simulation.
+  jitter_enabled: true
+  jitter_max_ms: 30           # Max random packet timing shift.
+  packet_loss_rate: 0.03      # 3% packet loss.
+
+dsp:
+  
+  gcc_max_delay_ms: 200       # We search echo delay only within +/- 200 ms.
+
+  
+  nlms_filter_ms: 160         # Adaptive filter length.
+  nlms_mu: 0.18               # Adaptation step size.
+  nlms_eps: 0.000001          # Numerical stability term.
+
+  # Residual echo suppression.
+  residual_suppression_strength: 0.35
+
+barge_in:
+  # Barge-in means near-end human speech is present while far-end agent audio is active.
+  min_near_energy_db: -42.0
+  min_residual_to_echo_ratio_db: -6.0
+  trigger_consecutive_frames: 3
+  release_consecutive_frames: 8
+
+metrics:
+  latency_budget_ms: 40       
+  erle_window_ms: 200         
+  output_dir: outputs

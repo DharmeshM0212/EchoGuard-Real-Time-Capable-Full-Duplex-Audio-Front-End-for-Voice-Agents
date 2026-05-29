@@ -1,0 +1,14 @@
+{
+  "num_pairs": 10,
+  "mean_raw_wer": 0.7465079365079366,
+  "mean_echoguard_wer": 0.11484126984126983,
+  "mean_near_reference_wer": 0.11484126984126983,
+  "median_raw_wer": 1.0,
+  "median_echoguard_wer": 0.125,
+  "mean_absolute_wer_improvement": 0.6316666666666667,
+  "mean_relative_wer_improvement_percent": 84.61620242398469,
+  "pairs_improved": 7,
+  "pairs_same_or_better": 10,
+  "mean_delay_error_samples": 0.0,
+  "mean_erle_db": 7.72543363571167
+}

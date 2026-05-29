@@ -1,0 +1,18 @@
+EchoGuard Demo Summary
+
+Estimated echo delay: 1360 samples
+True echo delay: 1360 samples
+Delay error: 0.000 ms
+Delay confidence: 168.213
+Input SNR: 2.593 dB
+Output SNR: 11.354 dB
+SNR gain: 8.761 dB
+Echo reduction: 21.185 dB
+Mean ERLE: 8.200 dB
+Median ERLE: 0.000 dB
+Real-time factor: 0.08164
+Faster than realtime: True
+Barge-in detected: True
+Barge-in latency: 570.0
+False barge-in frames: 0
+False barge-in rate: 0.00000

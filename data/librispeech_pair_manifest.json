@@ -1,0 +1,18 @@
+{
+  "dataset_root": "C:\\Users\\DHARMESH M\\Documents\\Projects\\speechguard\\data\\external\\LibriSpeech",
+  "far_agent": {
+    "utt_id": "8629-261139-0067",
+    "source": "C:\\Users\\DHARMESH M\\Documents\\Projects\\speechguard\\data\\external\\LibriSpeech\\train-clean-5\\8629\\261139\\8629-261139-0067.flac",
+    "duration_sec": 3.565,
+    "text": "but she mistook the action mistook my purpose and",
+    "output": "C:\\Users\\DHARMESH M\\Documents\\Projects\\speechguard\\data\\far_agent.wav"
+  },
+  "near_user": {
+    "utt_id": "118-47824-0030",
+    "source": "C:\\Users\\DHARMESH M\\Documents\\Projects\\speechguard\\data\\external\\LibriSpeech\\train-clean-5\\118\\47824\\118-47824-0030.flac",
+    "duration_sec": 2.745,
+    "text": "graham on the other hand was ill at ease",
+    "output": "C:\\Users\\DHARMESH M\\Documents\\Projects\\speechguard\\data\\near_user.wav",
+    "transcript": "C:\\Users\\DHARMESH M\\Documents\\Projects\\speechguard\\data\\near_user.txt"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "baseline": {
+    "method": "raw_microphone_energy_gate",
+    "floor_db": -31.688364028930664,
+    "threshold_db": -28.688364028930664,
+    "barge_in_detected": true,
+    "barge_in_latency_ms": 30.0,
+    "first_detection_time_sec": 2.63,
+    "false_barge_in_frames": 58,
+    "false_barge_in_rate": 0.41134751773049644
+  },
+  "echoguard": {
+    "method": "echo_aware_adaptive_residual_detector",
+    "barge_in_detected": true,
+    "barge_in_latency_ms": 40.0,
+    "first_detection_time_sec": 2.64,
+    "false_barge_in_frames": 0,
+    "false_barge_in_rate": 0.0
+  }
+}
